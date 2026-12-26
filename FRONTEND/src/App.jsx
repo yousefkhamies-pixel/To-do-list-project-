@@ -8,13 +8,13 @@ function App() {
 
   // Initial tasks
   const [tasks, setTasks] = useState([]);
-  useEffect(() => {
+  useEffect(() => {   // awel mara fa heya httb3 mara wa7da 
   fetch(`${API_URL}/tasks`)
-    .then(response => response.json())
+    .then(response => response.json())  
     .then(data => {
       setTasks(data.tasks);
-    })
-    .catch(error => {
+    })    
+    .catch(error => {  
       console.error("Error fetching tasks:", error);
     });
 }, []);
